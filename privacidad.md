@@ -24,7 +24,7 @@ El responsable es Patricio Manquepillan. Puedes escribirnos a ptorresmanque@gmai
 
 ## Qué recibe nuestro servidor
 
-Para mantener el catálogo al día, la app descarga un archivo público con todos los beneficios, el mismo para todas las personas. Como en cualquier conexión a internet, el proveedor que lo aloja (Supabase) ve la dirección IP y el tipo de dispositivo que lo pide. La app no le envía tus tarjetas, tu comuna ni tu ubicación.
+Para mantener el catálogo al día, la app descarga un archivo público con todos los beneficios, el mismo para todas las personas. Como en cualquier conexión a internet, el proveedor que lo aloja (Supabase; en las versiones de prueba, GitHub) ve la dirección IP y el tipo de dispositivo que lo pide. La app no le envía tus tarjetas, tu comuna ni tu ubicación.
 
 ## Reportes de fallos
 
